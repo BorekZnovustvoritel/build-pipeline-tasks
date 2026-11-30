@@ -158,7 +158,7 @@ spec:
       - name: name
         value: prefetch-dependencies-oci-ta-min
       - name: bundle
-        value: quay.io/konflux-ci/tekton-catalog/task-prefetch-dependencies-oci-ta-min:0.12.0@sha256:b064fa8441e42260da4d27ee8dc0b23afbb79c3d88f27ae789e6f7340e4c892b
+        value: quay.io/konflux-ci/tekton-catalog/task-prefetch-dependencies-oci-ta-min:0.12.1@sha256:fb468256c10d59343ea612df8a3f457d2e655e36875db6ceaba2f67d3dc85e03
       - name: kind
         value: task
       resolver: bundles
@@ -216,7 +216,7 @@ spec:
       - name: name
         value: buildah-oci-ta-min
       - name: bundle
-        value: quay.io/konflux-ci/tekton-catalog/task-buildah-oci-ta-min:0.15.0@sha256:32f0e8b4111066d24486e4e06f32b67e0e5f76f88b02362474e3301709348003
+        value: quay.io/konflux-ci/tekton-catalog/task-buildah-oci-ta-min:0.16.0@sha256:a4ad2c5aed6c112cff9ca2005a6ad79c8c3535271abf7f97d22f2577df227124
       - name: kind
         value: task
       resolver: bundles
@@ -303,7 +303,7 @@ spec:
       - name: name
         value: sast-shell-check-oci-ta-min
       - name: bundle
-        value: quay.io/konflux-ci/tekton-catalog/task-sast-shell-check-oci-ta-min:0.1.1@sha256:e48587ffa34224ab113ea62f1237cf3c5f80d97a7ac732ad354f417d17ef9099
+        value: quay.io/konflux-ci/tekton-catalog/task-sast-shell-check-oci-ta-min:0.1.2@sha256:3cbc7f681d5fd91c970af70930c21b19843074d23f6fffc4961de8aa624c672a
       - name: kind
         value: task
       resolver: bundles
@@ -329,7 +329,7 @@ spec:
       - name: name
         value: sast-unicode-check-oci-ta-min
       - name: bundle
-        value: quay.io/konflux-ci/tekton-catalog/task-sast-unicode-check-oci-ta-min:0.4.1@sha256:f4c3381a2e86c7e2c46f3556ddf3a829086582c438ecfb78100e37e68395a8a3
+        value: quay.io/konflux-ci/tekton-catalog/task-sast-unicode-check-oci-ta-min:0.4.2@sha256:340f4b4c8425137aa770ed90d6380dab5ac6b1316bf60481aa1a1464f7311d13
       - name: kind
         value: task
       resolver: bundles
