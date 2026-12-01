@@ -11,6 +11,13 @@ If that's not something you ever plan to do, consider removing this section.
 
 *Nothing yet.*
 
+## 0.16.1
+
+### Fixed
+
+- Fixed the value of image digest in SBOMs for images built with
+  `CONTEXTUALIZE_SBOM` set to `true` and `BUILDAH_FORMAT` set to `docker`.
+
 ## 0.16.0
 
 ### Changed
